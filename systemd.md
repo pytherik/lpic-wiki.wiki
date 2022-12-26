@@ -43,7 +43,7 @@ Units sind an unterschiedlichen Stellen zu finden:
 Boot-Targets
 -
 
-![runlevel.targets](vimwiki/img/boot_targets.png)
+![boot_targets](https://user-images.githubusercontent.com/62411607/209526590-adb25cc3-cd09-4468-8046-5dc0dfe2f003.png)  
 
 - `systemctl isolate graphical.target` wechselt den 'runlevel'
 - `systemctl get-default` zeigt den default-level an
