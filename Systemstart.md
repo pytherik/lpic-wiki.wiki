@@ -1,9 +1,11 @@
 # Der LINUX Systemstart
 - **BIOS/UEFI** initialisiert den Start der Maschine
-- **MBR** startet den Bootloader, bei Linux Grub
+- **MBR** startet den Bootloader, bei Linux
+ Grub
 - **GRUB/GRUB2** startet initrd
 
-![Systemstart](vimwiki/img/systemstart.png)
+![systemstart](https://user-images.githubusercontent.com/62411607/209525261-4c51b211-9c11-4ab9-9ff2-894db57c1561.png)
+
 - **initrd** (initial ramdisk): Minimal Kernel
   - notwendige Kernelmodule identifizieren die die gefundene Hardware  
     unterstützen und mounten
