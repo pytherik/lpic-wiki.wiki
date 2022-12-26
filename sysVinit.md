@@ -17,7 +17,7 @@ Bedeutung bei der Verwaltung von Serverdiensten.
   - K\<Ziffer>\<Skriptname> - stoppt Skript
 - **Runlevel [0-6]** sind die verschiedenen Bootlevel rc[0-6]
   
-  ![Runlevel](vimwiki/img/runlevel.png)
+![runlevel](https://user-images.githubusercontent.com/62411607/209525746-aec076fb-132b-4045-b44f-7d6503b882fa.png)
   
 Befehle:
 - `ps ax` - alle Prozesse anzeigen
