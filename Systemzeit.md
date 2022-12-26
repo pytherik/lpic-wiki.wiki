@@ -58,6 +58,6 @@ NTP (Network Time Protocol)
   - die Zeit zwischen Senden und Empfang eines Zeitwertes kann sehr genau  
 	herausgerechnet werden. Dadurch minimale Abweichungen.
 
+![internetzeit](https://user-images.githubusercontent.com/62411607/209526407-51c16011-eb36-4b5c-a404-a12a3292408d.png)
 
-![Internetzeit](vimwiki/img/internetzeit.png)
 
