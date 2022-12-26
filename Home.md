@@ -2,3 +2,4 @@
 
 - ### Bash
   - [find](https://github.com/pytherik/lpic-wiki/wiki/find)
+  - [ls](https://github.com/pytherik/lpic-wiki/wiki/ls)
