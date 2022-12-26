@@ -1,9 +1,4 @@
 # Inhalt
 
-  * ### [[LPIC]]
-  * ### [Bash](BashCommands)
-  * ### [[Logic]]
-  * ### [[Installation]]
-  * ### [[Python]]
-  * ### [[Ruby]]
-  * ### [[Shortcuts]]
+- ### Bash
+  - [find](https://github.com/pytherik/lpic-wiki/wiki/find)
