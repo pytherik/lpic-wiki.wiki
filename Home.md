@@ -4,6 +4,7 @@
   - [find](https://github.com/pytherik/lpic-wiki/wiki/find)
   - [ls](https://github.com/pytherik/lpic-wiki/wiki/ls)
   - [ps](https://github.com/pytherik/lpic-wiki/wiki/ps)
+  - [tar](https://github.com/pytherik/lpic-wiki/wiki/tar)
   - [pipes und filter](https://github.com/pytherik/lpic-wiki/wiki/Pipes-und-Filter)
   - [Standardausgabe und -fehler](https://github.com/pytherik/lpic-wiki/wiki/Standard--Ausgabe-und--Fehler)
   - [Shell Umgebung](https://github.com/pytherik/lpic-wiki/wiki/Shell-Umgebung)
