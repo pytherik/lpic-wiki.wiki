@@ -5,3 +5,6 @@
   - [ls](https://github.com/pytherik/lpic-wiki/wiki/ls)
   - [ps](https://github.com/pytherik/lpic-wiki/wiki/ps)
   - [pipes und filter](https://github.com/pytherik/lpic-wiki/wiki/Pipes-und-Filter)
+
+- ### System
+  - [Hardwareverwaltung](https://github.com/pytherik/lpic-wiki/wiki/Hardwareverwaltung)
