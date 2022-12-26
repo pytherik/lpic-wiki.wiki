@@ -104,6 +104,9 @@ $ fmt -w 80 datei.txt         setzt den Zeilenumbruch auf 80 statt Standart 75
 
 > Hiermit lassen sich mehrere Dateien zusammenführen. Spalten werden durch einen  
 > konfigurierbaren Parameter voneinander getrennt (Standart ist TAB).  
+```
+paste -d '_' file1 file2
+```
 
 **split und md5sum, sha256sum**
 
