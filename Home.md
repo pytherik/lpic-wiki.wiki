@@ -4,3 +4,4 @@
   - [find](https://github.com/pytherik/lpic-wiki/wiki/find)
   - [ls](https://github.com/pytherik/lpic-wiki/wiki/ls)
   - [ps](https://github.com/pytherik/lpic-wiki/wiki/ps)
+  - [pipes und filter](https://github.com/pytherik/lpic-wiki/wiki/Pipes-und-Filter)
