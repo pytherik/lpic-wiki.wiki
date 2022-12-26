@@ -7,4 +7,5 @@
   - [pipes und filter](https://github.com/pytherik/lpic-wiki/wiki/Pipes-und-Filter)
 
 - ### System
+  - [systemd](https://github.com/pytherik/lpic-wiki/wiki/systemd)
   - [Hardwareverwaltung](https://github.com/pytherik/lpic-wiki/wiki/Hardwareverwaltung)
