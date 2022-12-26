@@ -11,3 +11,4 @@
   - [systemd](https://github.com/pytherik/lpic-wiki/wiki/systemd)
   - [shared libraries](https://github.com/pytherik/lpic-wiki/wiki/shared-libraries)
   - [Hardwareverwaltung](https://github.com/pytherik/lpic-wiki/wiki/Hardwareverwaltung)
+  - [Localization](https://github.com/pytherik/lpic-wiki/wiki/Localization)
