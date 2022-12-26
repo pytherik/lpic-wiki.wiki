@@ -16,6 +16,7 @@
   - [Hardwareverwaltung](https://github.com/pytherik/lpic-wiki/wiki/Hardwareverwaltung)
   - [Systemzeit](https://github.com/pytherik/lpic-wiki/wiki/Systemzeit)
   - [Localization](https://github.com/pytherik/lpic-wiki/wiki/Localization)
+  - [USB UDEV d-bus](https://github.com/pytherik/lpic-wiki/wiki/USB-udev-dbus)
 - ### Praxis
   - [Zeichencodierung](https://github.com/pytherik/lpic-wiki/wiki/Zeichenkodierungen)
   - [Partitionierung](https://github.com/pytherik/lpic-wiki/wiki/Partitionierung)  
