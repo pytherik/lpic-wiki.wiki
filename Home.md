@@ -5,6 +5,7 @@
   - [ls](https://github.com/pytherik/lpic-wiki/wiki/ls)
   - [ps](https://github.com/pytherik/lpic-wiki/wiki/ps)
   - [pipes und filter](https://github.com/pytherik/lpic-wiki/wiki/Pipes-und-Filter)
+  - [Standardausgabe und -fehler](https://github.com/pytherik/lpic-wiki/wiki/Standard--Ausgabe-und--Fehler)
 
 - ### System
   - [systemd](https://github.com/pytherik/lpic-wiki/wiki/systemd)
