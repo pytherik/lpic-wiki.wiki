@@ -16,3 +16,5 @@
   - [Hardwareverwaltung](https://github.com/pytherik/lpic-wiki/wiki/Hardwareverwaltung)
   - [Systemzeit](https://github.com/pytherik/lpic-wiki/wiki/Systemzeit)
   - [Localization](https://github.com/pytherik/lpic-wiki/wiki/Localization)
+- ### Praxis
+  - [Zeichencodierung](https://github.com/pytherik/lpic-wiki/wiki/Zeichenkodierungen)
