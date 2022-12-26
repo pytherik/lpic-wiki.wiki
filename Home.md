@@ -8,6 +8,7 @@
   - [pipes und filter](https://github.com/pytherik/lpic-wiki/wiki/Pipes-und-Filter)
   - [Standardausgabe und -fehler](https://github.com/pytherik/lpic-wiki/wiki/Standard--Ausgabe-und--Fehler)
   - [Shell Umgebung](https://github.com/pytherik/lpic-wiki/wiki/Shell-Umgebung)
+  - [Variablensubstitution](https://github.com/pytherik/lpic-wiki/wiki/Variablensubstitution)
 - ### System
   - [Systemstart](https://github.com/pytherik/lpic-wiki/wiki/Systemstart)
   - [systemd](https://github.com/pytherik/lpic-wiki/wiki/systemd)
