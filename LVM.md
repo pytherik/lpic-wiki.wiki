@@ -19,8 +19,8 @@ Volume Groups zusammen und und legt darin individuell Logical Volumes an.
   - ist kein Backup
 - LV-Mirroring (zwei Physical Volumes spiegeln ein Logical Volume)
 #### Beispielpartitionierung mit Einhängepunkten:
+![lvm](https://user-images.githubusercontent.com/62411607/209526190-cb17c7d5-52e6-44e6-b74b-3469e2d13be2.png)
 
-![lvm](https://user-images.githubusercontent.com/62411607/209525918-acae54c0-3418-47f6-9711-197139eec81d.png  
 
 > In CentOs ist LVM bereits vorinstalliert
 
