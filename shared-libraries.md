@@ -6,7 +6,8 @@ dieser an einer Stelle und verschlankt somit seinen Code.
 Dadurch entstehen Abhängigkeiten die zu Problemen führen können:  
 wenn eine Bibliothek die von einem Programm benötigt wird nicht vorhanden ist,  
 dann funktioniert es nicht (mehr).
-![shared-libraries](vimwiki/img/shared_libraries.png)
+![shared_libraries](https://user-images.githubusercontent.com/62411607/209525814-e072ae57-a7dc-47b8-b632-8335a5e8a2ba.png)
+es.png)
 ### Organisation
 - **ld.so** prüft bei einem Programmstart dessen Abhängigkeiten, lädt sie  
   in den Arbeitsspeicher und verlinkt sie dann dynamisch mit dem Programm.  
