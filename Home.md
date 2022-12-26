@@ -9,6 +9,7 @@
   - [Standardausgabe und -fehler](https://github.com/pytherik/lpic-wiki/wiki/Standard--Ausgabe-und--Fehler)
   - [Shell Umgebung](https://github.com/pytherik/lpic-wiki/wiki/Shell-Umgebung)
 - ### System
+  - [Systemstart](https://github.com/pytherik/lpic-wiki/wiki/Systemstart)
   - [systemd](https://github.com/pytherik/lpic-wiki/wiki/systemd)
   - [shared libraries](https://github.com/pytherik/lpic-wiki/wiki/shared-libraries)
   - [Hardwareverwaltung](https://github.com/pytherik/lpic-wiki/wiki/Hardwareverwaltung)
