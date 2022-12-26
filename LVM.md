@@ -18,15 +18,9 @@ Volume Groups zusammen und und legt darin individuell Logical Volumes an.
   - dient zu Wiederherstellung
   - ist kein Backup
 - LV-Mirroring (zwei Physical Volumes spiegeln ein Logical Volume)
-
-```
-
-```
 #### Beispielpartitionierung mit Einhängepunkten:
-![LVM Schaubild](vimwiki/img/lvm.png)
-```
 
-```
+![lvm](https://user-images.githubusercontent.com/62411607/209525918-acae54c0-3418-47f6-9711-197139eec81d.png
 > In CentOs ist LVM bereits vorinstalliert
 
 unter Ubuntu:
