@@ -21,3 +21,4 @@
   - [Zeichencodierung](https://github.com/pytherik/lpic-wiki/wiki/Zeichenkodierungen)
   - [Partitionierung](https://github.com/pytherik/lpic-wiki/wiki/Partitionierung)  
   - [Logical Volumes](https://github.com/pytherik/lpic-wiki/wiki/LVM)
+  - [Cronjobs](https://github.com/pytherik/lpic-wiki/wiki/Automatisierung---Cronjobs)
