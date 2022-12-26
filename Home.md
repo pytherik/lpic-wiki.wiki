@@ -18,5 +18,5 @@
   - [Localization](https://github.com/pytherik/lpic-wiki/wiki/Localization)
 - ### Praxis
   - [Zeichencodierung](https://github.com/pytherik/lpic-wiki/wiki/Zeichenkodierungen)
-  - [Partitionierung](https://github.com/pytherik/lpic-wiki/wiki/Partitionierung)
-  -[Logical Volumes](https://github.com/pytherik/lpic-wiki/wiki/LVM)
+  - [Partitionierung](https://github.com/pytherik/lpic-wiki/wiki/Partitionierung)  
+  - [Logical Volumes](https://github.com/pytherik/lpic-wiki/wiki/LVM)
