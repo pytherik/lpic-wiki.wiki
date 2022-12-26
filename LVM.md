@@ -20,7 +20,8 @@ Volume Groups zusammen und und legt darin individuell Logical Volumes an.
 - LV-Mirroring (zwei Physical Volumes spiegeln ein Logical Volume)
 #### Beispielpartitionierung mit Einhängepunkten:
 
-![lvm](https://user-images.githubusercontent.com/62411607/209525918-acae54c0-3418-47f6-9711-197139eec81d.png
+![lvm](https://user-images.githubusercontent.com/62411607/209525918-acae54c0-3418-47f6-9711-197139eec81d.png  
+
 > In CentOs ist LVM bereits vorinstalliert
 
 unter Ubuntu:
