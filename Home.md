@@ -27,5 +27,6 @@
 
 # Andere Wikis
 
--  ## [Linux-Grundlagen Wiki](https://github.com/pytherik/Linux-Grundlagen/wiki)
--  ## [Netzwerk-Grundlagen Wiki](https://github.com/pytherik/netzwerk-grundlagen)
+- ## [Linux-Grundlagen](https://github.com/pytherik/Linux-Grundlagen/wiki)
+- ## [Netzwerk-Grundlagen](https://github.com/pytherik/netzwerk-grundlagen)
+- ## [learnig-git](https://github.com/pytherik/learning-git/wiki)
