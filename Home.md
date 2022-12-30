@@ -24,3 +24,8 @@
   - [Logical Volumes](https://github.com/pytherik/lpic-wiki/wiki/LVM)
   - [Cronjobs](https://github.com/pytherik/lpic-wiki/wiki/Automatisierung---Cronjobs)
   - [Benutzerverwaltung](https://github.com/pytherik/lpic-wiki/wiki/Benutzerverwaltung)
+
+# Andere Wikis
+
+-  [zum Linux-Grundlagen Wiki](https://github.com/pytherik/Linux-Grundlagen/wiki)
+-  
